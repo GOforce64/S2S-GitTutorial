@@ -1,0 +1,22 @@
+# Exercise 1: Add and Commit
+
+Hello First-Year Git Learner!
+
+Your task in this exercise is to:
+1. Add your name below
+2. Save this file
+3. Use "git add" to stage this file
+4. Use "git commit" to create a snapshot
+
+Go back to the README.md and follow the steps in Exercise 1!
+
+---
+My name is: [Your name here]
+
+Date completed: [Date here]
+---
+
+After you complete this exercise, you'll have created your first Git commit!
+This file will be saved in Git's history forever (or until you delete the repository).
+
+Good luck!

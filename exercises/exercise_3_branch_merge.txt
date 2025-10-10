@@ -1,0 +1,25 @@
+# Exercise 3: Branch and Merge
+
+Welcome to the final exercise! 👋
+
+In this exercise, you'll learn to:
+- Create a new branch (like an alternate timeline)
+- Switch between branches (git switch)
+- Make changes in different branches
+- Merge branches together (combine your work)
+
+Go back to the README.md and follow the steps in Exercise 3!
+
+---
+Practice area for the "my-experiment" branch:
+
+
+
+
+
+---
+
+Remember: Branches let you try new things without breaking your main work!
+Think of them as parallel universes where you can experiment safely.
+
+Now you know the 20% Git commands that you'll use for 80% of your career.
