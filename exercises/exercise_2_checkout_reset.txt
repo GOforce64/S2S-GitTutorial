@@ -8,7 +8,7 @@ In this exercise, you'll learn to:
 - Remove files from the staging area (git reset)
 - Travel back in time to old commits (git checkout)
 
-Go back to the README.md and follow the steps in Exercise 2!
+📖 Full instructions: exercises/GUIDE_2_checkout_reset.md
 
 ---
 Practice area (feel free to add and delete text here):

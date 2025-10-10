@@ -3,12 +3,13 @@
 Hello First-Year Git Learner!
 
 Your task in this exercise is to:
-1. Add your name below
-2. Save this file
-3. Use "git add" to stage this file
-4. Use "git commit" to create a snapshot
+1. Read the detailed guide: GUIDE_1_add_commit.md
+2. Add your name below
+3. Save this file
+4. Use "git add" to stage this file
+5. Use "git commit" to create a snapshot
 
-Go back to the README.md and follow the steps in Exercise 1!
+📖 Full instructions: exercises/GUIDE_1_add_commit.md
 
 ---
 My name is: [Your name here]

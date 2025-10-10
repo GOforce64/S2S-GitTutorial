@@ -8,7 +8,7 @@ In this exercise, you'll learn to:
 - Make changes in different branches
 - Merge branches together (combine your work)
 
-Go back to the README.md and follow the steps in Exercise 3!
+📖 Full instructions: exercises/GUIDE_3_branch_merge.md
 
 ---
 Practice area for the "my-experiment" branch:
