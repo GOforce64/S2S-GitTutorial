@@ -1,0 +1,23 @@
+- `git status` - See what's changed
+- `git add <file>` - Stage files for commit
+!!! git add .      Stages all changes
+- `git commit -m "message"` - Save a snapshot
+- `git log` - View commit history
+
+###view changes - '
+git diff
+
+### 3. Undo your changes (discard everything you just typed)
+git checkout -- exercises/exercise_2_checkout_reset.txt
+
+git reset  - unstages it chanes remain but you have to satge it agian to commit.
+
+git log --oneline      -to see history then
+git checkout a3f5d21   -to go BACK IN TIME to view how files where at that commit
+git switch main        - back to present
+
+git switch -c (new branch name)
+git switch main
+git branch   (list)
+git merge my0experiment0branch
+git branch -d my-experiment
